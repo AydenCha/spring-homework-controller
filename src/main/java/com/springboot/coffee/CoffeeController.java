@@ -1,13 +1,15 @@
 package com.springboot.coffee;
 
 import jakarta.annotation.PostConstruct;
+import org.springframework.stereotype.Controller;
 import org.springframework.web.bind.annotation.RequestMapping;
-import org.springframework.web.bind.annotation.RestController;
+import org.springframework.web.bind.annotation.ResponseBody;
 
 import java.util.HashMap;
 import java.util.Map;
 
-@RestController
+@Controller
+@ResponseBody
 @RequestMapping("/v1/coffees")
 public class CoffeeController {
     private final Map<Long, Map<String, Object>> coffees = new HashMap<>();
